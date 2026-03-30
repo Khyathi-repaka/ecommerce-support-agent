@@ -1,0 +1,75 @@
+TITLE: ShopEase Marketplace Seller Policy & Buyer Protections
+SOURCE: ShopEase Internal Policy Document v1.9
+SECTION: Marketplace
+LAST UPDATED: January 2026
+
+---
+
+SECTION 1: MARKETPLACE OVERVIEW
+
+1.1 ShopEase Marketplace allows third-party sellers to list and sell products on the ShopEase platform. These sellers are independent businesses, not ShopEase employees or subsidiaries.
+
+1.2 Marketplace orders are identified in the order confirmation as "Sold by [Seller Name], Fulfilled by [Seller/ShopEase]."
+
+1.3 Fulfillment Types
+  - "Fulfilled by ShopEase" (FBS): Seller's inventory stored in ShopEase warehouses; ShopEase handles shipping and basic customer service.
+  - "Fulfilled by Seller" (FBSeller): Seller stores and ships inventory independently; seller is responsible for shipping and primary customer service.
+
+---
+
+SECTION 2: SELLER RETURN POLICIES
+
+2.1 Fulfilled by ShopEase (FBS) sellers are required to offer a minimum 30-day return window matching ShopEase's standard policy.
+
+2.2 Fulfilled by Seller (FBSeller) sellers set their own return windows, which may be shorter (minimum 14 days per ShopEase Marketplace Agreement) or longer.
+
+2.3 Customers must check the individual seller's return policy displayed on the product listing page before purchase. ShopEase standard return policy does NOT automatically apply to all marketplace sellers.
+
+2.4 Sellers may classify additional categories as non-returnable beyond ShopEase's standard non-returnable list. These restrictions are valid if disclosed at time of purchase.
+
+---
+
+SECTION 3: SHOPEASE BUYER PROTECTION
+
+3.1 Buyer Protection Coverage
+ShopEase Buyer Protection covers marketplace purchases when:
+  - The item never arrived (lost in transit)
+  - The item arrived significantly damaged or defective
+  - The item is significantly not as described
+  - The seller fails to respond or resolve within the stipulated timeframe
+
+3.2 Coverage Limits
+  - Standard Buyer Protection: Up to $500 per order
+  - Prime Buyer Protection: Up to $1,000 per order (for ShopEase Prime members)
+
+3.3 Exclusions from Buyer Protection
+  - Buyer Protection does not cover change-of-mind returns — the seller's return policy governs
+  - Does not cover items damaged by the customer post-delivery
+  - Does not cover counterfeit claims without third-party verification
+  - Does not cover orders where the customer initiated a chargeback before contacting ShopEase
+
+3.4 Filing a Buyer Protection Claim
+  - Customer must first contact the seller and wait 5 business days for response
+  - If unresolved, customer opens a Buyer Protection claim via ShopEase portal
+  - Claims must be filed within 60 days of the estimated delivery date
+
+---
+
+SECTION 4: SELLER RESPONSIBILITY AND LIABILITY
+
+4.1 Marketplace sellers are independently liable for their product descriptions, safety compliance, and fulfillment performance.
+
+4.2 ShopEase is not liable for seller-specific policies, including but not limited to: extended processing times, seller-imposed restocking fees (up to 15% allowed under Marketplace Agreement), or seller refusals within their stated policy.
+
+4.3 Seller Restocking Fees
+Marketplace sellers may charge a restocking fee of up to 15% for non-defective returns. This must be disclosed on the product listing. ShopEase standard policy does not allow restocking fees on first-party orders.
+
+---
+
+SECTION 5: FRAUD AND COUNTERFEIT GOODS
+
+5.1 Customers who suspect they received counterfeit goods should report immediately to ShopEase Trust & Safety team (not standard support).
+
+5.2 Counterfeit claims require third-party brand verification. ShopEase will temporarily suspend the seller pending investigation.
+
+5.3 Confirmed counterfeit purchases result in a full refund to the customer regardless of return window or category restrictions.

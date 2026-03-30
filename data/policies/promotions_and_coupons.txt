@@ -1,0 +1,78 @@
+TITLE: ShopEase Promotions, Coupons & Discount Policy
+SOURCE: ShopEase Internal Policy Document v2.1
+SECTION: Promotions and Coupons
+LAST UPDATED: January 2026
+
+---
+
+SECTION 1: COUPON AND PROMO CODE USAGE
+
+1.1 General Rules
+Promotional codes and coupons are single-use unless explicitly stated otherwise. Once applied to a completed order, the code is considered redeemed and cannot be reused even if the order is later returned or cancelled.
+
+1.2 One Code Per Order
+Only one promotional code or coupon may be applied per order. Codes cannot be stacked or combined, except for ShopEase Prime member discount stacking as described in Section 4.
+
+1.3 Minimum Order Requirements
+Most promo codes have a minimum cart value (before taxes and shipping). If the cart value drops below the minimum after item removal or return, the discount is voided.
+
+1.4 Category Restrictions
+Promo codes may exclude specific categories including electronics, luxury goods, grocery/food items, and marketplace seller products. Category restrictions are listed on the promotion's terms page at time of code issuance.
+
+1.5 Expiration
+All coupon codes expire at 11:59 PM EST on the stated expiration date. Expired codes will not be honored under any circumstances, including technical issues that prevented use before expiry.
+
+---
+
+SECTION 2: SALE PRICES AND PRICE MATCHING
+
+2.1 ShopEase does not offer price matching against competitor websites.
+
+2.2 Price Adjustments
+If an item purchased at full price goes on sale within 7 days of purchase, customers may request a one-time price adjustment. The difference will be refunded as store credit (not to the original payment method). Limit: one price adjustment per customer per 30-day period.
+
+2.3 Final Sale Items
+Items marked "Final Sale" are excluded from price adjustments and cannot be returned.
+
+---
+
+SECTION 3: PROMOTIONAL EVENTS
+
+3.1 Flash Sales
+Flash sale pricing is only valid during the stated flash sale window. Orders placed before or after the window do not qualify for flash sale pricing. Flash sale items are often limited quantity; pricing may revert mid-sale if stock is exhausted.
+
+3.2 Black Friday / Cyber Monday
+Special promotional event pricing applies only to orders placed during the event window. Holiday return window extension (Section 1.2 of Returns Policy) applies to purchases made November 1 – December 31.
+
+3.3 Bundle Deals
+Bundle deals are priced as a unit. Returning one item from a bundle will result in a partial refund calculated at the individual item's non-bundle price minus the bundle discount proportionally. Bundle discounts are not preserved on partial returns.
+
+---
+
+SECTION 4: SHOPEASE PRIME MEMBERSHIP DISCOUNTS
+
+4.1 Prime members receive an additional 5% discount on all first-party ShopEase items automatically applied at checkout.
+
+4.2 Prime discounts may be stacked with one (1) promotional code simultaneously, unlike non-Prime orders.
+
+4.3 If a Prime membership lapses or is cancelled, Prime-exclusive discounts applied to prior orders are not revoked. However, pending/unshipped orders lose the Prime discount.
+
+---
+
+SECTION 5: REFERRAL CREDITS AND STORE CREDIT
+
+5.1 Referral credits are issued as store credit and expire 12 months from the date of issuance.
+
+5.2 Store credit cannot be transferred, sold, or converted to cash.
+
+5.3 Store credit is applied automatically at checkout before any other payment method. Customers cannot choose to pay with a different method and save store credit for later if sufficient store credit is available.
+
+5.4 Refunds issued as store credit (e.g., partial refunds, price adjustments) follow the same expiry rules: 12 months from issuance.
+
+---
+
+SECTION 6: FRAUDULENT COUPON USE
+
+6.1 Accounts found to be abusing promotional codes (e.g., creating multiple accounts to reuse single-use codes, sharing employee-exclusive codes) will have their discounts reversed and may face account suspension.
+
+6.2 ShopEase reserves the right to cancel orders placed using fraudulently obtained or misused promotional codes, even after shipment.

@@ -1,0 +1,51 @@
+TITLE: ShopEase Order Cancellation Policy
+SOURCE: ShopEase Internal Policy Document v2.8
+SECTION: Cancellations
+LAST UPDATED: January 2026
+
+---
+
+SECTION 1: CANCELLATION WINDOW
+
+1.1 Standard Cancellation
+Orders may be cancelled free of charge within 1 hour of placement, provided the order has not yet entered the "Processing" or "Shipped" status. Cancellation requests submitted within this window are automatically approved and result in a full refund to the original payment method within 24 hours.
+
+1.2 After 1-Hour Window
+Once an order has moved to "Processing" status, cancellation is no longer guaranteed. Customers may submit a cancellation request, but ShopEase cannot guarantee the order will be stopped before shipment.
+
+1.3 Orders in Transit
+Orders that have already shipped (status: "Shipped" or "Out for Delivery") cannot be cancelled. Customers must wait for delivery and initiate a standard return per the Returns & Refunds Policy.
+
+---
+
+SECTION 2: MARKETPLACE SELLER ORDERS
+
+2.1 Cancellation requests for marketplace seller orders must be submitted through the ShopEase portal. ShopEase will relay the request to the seller, but cannot guarantee cancellation as each seller has their own fulfillment timeline.
+
+2.2 If a marketplace seller has already shipped the order, the cancellation will be denied and the customer must follow the seller's individual return policy, which may differ from ShopEase's standard policy.
+
+2.3 ShopEase does not hold liability for marketplace seller cancellation decisions.
+
+---
+
+SECTION 3: SUBSCRIPTION ORDERS
+
+3.1 Subscription orders (ShopEase Subscribe & Save) may be cancelled or skipped up to 24 hours before the scheduled processing date.
+
+3.2 Cancelling a subscription does not automatically cancel an already-placed subscription order. The order must be cancelled separately per Section 1.
+
+---
+
+SECTION 4: CANCELLATION AFTER PAYMENT ISSUES
+
+4.1 If a payment fails or is disputed after order placement, ShopEase reserves the right to automatically cancel the order.
+
+4.2 Customers whose orders are cancelled due to suspected fraud or payment failure will be notified via email and will not be charged.
+
+---
+
+SECTION 5: DIGITAL ORDERS
+
+5.1 Digital product orders (software, e-books, downloadable content) cannot be cancelled once the download link has been sent or the license key has been delivered, regardless of whether the content has been accessed.
+
+5.2 Pre-orders for digital products may be cancelled up to 24 hours before the release date.

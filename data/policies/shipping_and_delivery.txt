@@ -1,0 +1,94 @@
+TITLE: ShopEase Shipping, Delivery & Lost Package Policy
+SOURCE: ShopEase Internal Policy Document v4.1
+SECTION: Shipping and Delivery
+LAST UPDATED: February 2026
+
+---
+
+SECTION 1: SHIPPING METHODS AND TIMELINES
+
+1.1 Standard Shipping
+Standard shipping takes 5–7 business days from the shipment date. Available for all orders over $25. Orders under $25 may incur a $4.99 standard shipping fee.
+
+1.2 Expedited Shipping
+Expedited shipping takes 2–3 business days from the shipment date. Fee: $9.99 per order.
+
+1.3 Overnight Shipping
+Next business day delivery if ordered before 12:00 PM local time. Fee: $19.99 per order. Not available for hazardous materials, oversized items, or Alaska/Hawaii addresses.
+
+1.4 Free Shipping Threshold
+Orders totaling $50 or more (after discounts, before taxes) qualify for free standard shipping on first-party ShopEase orders. Marketplace seller orders may have separate shipping charges set by the seller.
+
+1.5 ShopEase Prime Members
+ShopEase Prime members receive free 2-day shipping on eligible first-party items at no additional cost.
+
+---
+
+SECTION 2: DELIVERY TIMEFRAMES BY REGION
+
+2.1 Continental United States (CONUS)
+Standard: 5–7 business days. Expedited: 2–3 business days. Overnight: Next business day.
+
+2.2 Alaska and Hawaii
+Standard: 7–12 business days. Expedited: 4–6 business days. Overnight shipping is NOT available.
+
+2.3 U.S. Territories (Puerto Rico, Guam, USVI)
+Standard shipping only: 10–15 business days. Expedited and overnight are not available. Additional shipping surcharges may apply: $5.99 for Puerto Rico, $14.99 for Guam and USVI.
+
+2.4 APO/FPO Addresses (Military)
+ShopEase ships to APO/FPO addresses via USPS only. Delivery may take 15–30 business days. ShopEase is not responsible for delays related to military mail routing.
+
+2.5 International Shipping
+ShopEase does not currently offer direct international shipping. International customers may use a package forwarding service at their own risk. ShopEase is not liable for customs delays, duties, or losses once the package leaves U.S. soil.
+
+---
+
+SECTION 3: LATE DELIVERIES
+
+3.1 Standard Shipping Delays
+If a standard shipping order has not been delivered within 10 business days of the ship date, customers may contact ShopEase support to initiate a late delivery inquiry.
+
+3.2 Expedited and Overnight Shipping Guarantees
+If an expedited or overnight shipment is not delivered within the promised window, ShopEase will refund the shipping upgrade fee (not the full order). Example: if overnight ($19.99) is missed, the $19.99 is refunded.
+
+3.3 Carrier Delays
+Delays caused by external carrier issues (weather, labor strikes, natural disasters) are outside ShopEase's control. Shipping fee refunds are not guaranteed in cases of force majeure carrier delays.
+
+3.4 Late Delivery of Perishables
+If a perishable item arrives late and is spoiled as a result of carrier delay (not the customer's absence), the customer must report within 48 hours with photographic evidence. ShopEase will review on a case-by-case basis and may offer store credit or a replacement.
+
+---
+
+SECTION 4: LOST PACKAGES
+
+4.1 Definition of Lost Package
+A package is considered "lost" if:
+  - Tracking shows no movement for 5+ business days AND
+  - The package has not been delivered AND
+  - It has been more than 10 business days since the estimated delivery date
+
+4.2 Investigation Process
+ShopEase will open a carrier investigation (typically 5–7 business days) before issuing a resolution. Customers may be asked to confirm their shipping address and confirm no neighbors or household members received the package.
+
+4.3 Resolution for Lost First-Party Orders
+After investigation confirms the package is lost:
+  - Full refund to original payment method, OR
+  - Replacement shipment at ShopEase's discretion
+  Customer chooses the preferred resolution.
+
+4.4 Resolution for Lost Marketplace Orders
+ShopEase will mediate between the customer and marketplace seller. Sellers are required by ShopEase Marketplace Agreement to resolve lost packages within 14 business days. If the seller fails to resolve, ShopEase Buyer Protection covers up to $500 per order.
+
+4.5 Stolen Packages ("Porch Piracy")
+If tracking shows "Delivered" but the customer did not receive the package:
+  - ShopEase will attempt one courtesy replacement for first-time occurrences on orders under $100
+  - Subsequent stolen package claims require a police report
+  - For orders over $100, a police report is required for the first claim as well
+
+---
+
+SECTION 5: INCORRECT ADDRESS / DELIVERY FAILURE
+
+5.1 If the customer provided an incorrect shipping address at checkout and the package is undeliverable, ShopEase is not liable for the loss. A replacement may be sent at the customer's expense (they pay shipping).
+
+5.2 If the package is returned to ShopEase due to delivery failure (3 failed attempts), ShopEase will contact the customer to arrange reshipment. Reshipment is charged at the standard shipping rate.

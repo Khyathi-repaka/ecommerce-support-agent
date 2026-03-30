@@ -1,0 +1,68 @@
+TITLE: ShopEase General Terms of Service & Account Policy
+SOURCE: ShopEase Internal Policy Document v5.0
+SECTION: Terms of Service and Account Policies
+LAST UPDATED: February 2026
+
+---
+
+SECTION 1: ACCOUNT ELIGIBILITY AND RESPONSIBILITY
+
+1.1 Customers must be 18 years or older (or 13+ with parental consent for ShopEase Junior accounts) to create a ShopEase account.
+
+1.2 Customers are responsible for all orders placed using their account credentials. ShopEase is not liable for unauthorized purchases resulting from shared or compromised passwords.
+
+1.3 Account Suspension
+ShopEase reserves the right to suspend or permanently close accounts that:
+  - Violate promotional code terms (Section 6 of Promotions Policy)
+  - Submit multiple fraudulent damage or lost package claims
+  - Initiate excessive chargebacks
+  - Engage in reseller abuse (purchasing items in bulk to resell using promotions)
+
+---
+
+SECTION 2: PRICING AND AVAILABILITY
+
+2.1 All prices listed on ShopEase are in USD unless otherwise stated.
+
+2.2 ShopEase reserves the right to cancel orders where pricing errors occur due to technical glitches, even after order confirmation. Customers will be notified and fully refunded.
+
+2.3 Product availability is not guaranteed. If an item becomes unavailable after order placement, ShopEase will cancel the item from the order and issue a full refund for that item.
+
+---
+
+SECTION 3: COMMUNICATION AND NOTIFICATIONS
+
+3.1 Order confirmation, shipping notifications, and refund confirmations are sent to the email address on file. Customers are responsible for ensuring their email address is current.
+
+3.2 ShopEase support operates: Monday–Friday 8AM–10PM EST, Saturday–Sunday 9AM–6PM EST.
+
+3.3 Average response times:
+  - Live Chat: Under 5 minutes during business hours
+  - Email: 24–48 hours
+  - Phone: Under 10 minutes hold time during business hours
+
+---
+
+SECTION 4: LIMITATION OF LIABILITY
+
+4.1 ShopEase's liability is limited to the value of the order in dispute. ShopEase is not liable for indirect, incidental, or consequential damages.
+
+4.2 ShopEase is not responsible for delays or failures caused by events outside its control including natural disasters, pandemics, labor strikes, or government-imposed restrictions.
+
+---
+
+SECTION 5: PRIVACY AND DATA
+
+5.1 ShopEase does not share customer personal data with third-party marketers without explicit consent.
+
+5.2 Order history and personal information may be reviewed by ShopEase agents for the purpose of resolving support tickets.
+
+5.3 Customers may request deletion of their account data under applicable privacy laws (CCPA for California residents). Processing takes 30 business days.
+
+---
+
+SECTION 6: GOVERNING LAW
+
+6.1 These policies are governed by the laws of the State of Delaware, USA.
+
+6.2 Any legal disputes between customers and ShopEase shall first be subject to good-faith negotiation, then binding arbitration per the ShopEase Arbitration Agreement, waiving the right to class action lawsuits.
